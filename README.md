@@ -1,4 +1,4 @@
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:3B82F6,100:10B981&height=200&section=header&text=Welcome%20to%20Kevin%27s%20AI%20Lab&fontSize=42&fontColor=ffffff&animation=fadeIn"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:B3000C,50:D42426,100:146B3A&height=200&section=header&text=Welcome%20to%20Kevin%27s%20AI%20Lab&fontSize=42&fontColor=ffffff&animation=fadeIn"/>
 
 <div align="center">
   <a href="mailto:KP@kevinpinard.studio"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
@@ -340,4 +340,4 @@ I'm Kevin Pinard, based in **Eustis, FL**. I spent **2.5 years as a data analyst
 
 </div>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:3B82F6,100:10B981&height=120&section=footer" alt=""/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:B3000C,50:D42426,100:146B3A&height=120&section=footer" alt=""/>
