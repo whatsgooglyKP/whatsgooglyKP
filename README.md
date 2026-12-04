@@ -1,15 +1,22 @@
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,100:14B8A6&height=200&section=header&text=Kevin%20Pinard&fontSize=48&fontColor=ffffff&animation=fadeIn&desc=Data%20analyst%20turned%20AI%20builder&descSize=18&descAlignY=68" alt="Kevin Pinard"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:3B82F6,100:10B981&height=200&section=header&text=Welcome%20to%20Kevin%27s%20AI%20Lab&fontSize=42&fontColor=ffffff&animation=fadeIn"/>
 
 <div align="center">
-  <a href="https://kevinpinard.studio/home"><img src="https://img.shields.io/badge/Portfolio-kevinpinard.studio-0F172A?style=for-the-badge&logo=About.me&logoColor=white" alt="Portfolio"/></a>
+  <a href="mailto:KP@kevinpinard.studio"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
   <a href="https://www.linkedin.com/in/pinardkevin"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="https://www.kaggle.com/kevinpolymath"><img src="https://img.shields.io/badge/Kaggle-kevinpolymath-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" alt="Kaggle"/></a>
-  <a href="https://www.youtube.com/@whatsgooglyKP"><img src="https://img.shields.io/badge/YouTube-%40whatsgooglyKP-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"/></a>
-  <a href="mailto:KP@kevinpinard.studio"><img src="https://img.shields.io/badge/Email-KP%40kevinpinard.studio-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+  <a href="https://kevinpinard.studio/home"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=About.me&logoColor=white" alt="Portfolio"/></a>
+  <a href="https://www.kaggle.com/kevinpolymath"><img src="https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" alt="Kaggle"/></a>
+  <a href="https://www.youtube.com/@whatsgooglyKP"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"/></a>
+  <a href="https://github.com/whatsgooglyKP/NFL-Big-Data-Bowl-2027-Combine-Testing.v1"><img src="https://img.shields.io/badge/Status-Building%20NFL%20Big%20Data%20Bowl-blue?style=for-the-badge&logo=github&logoColor=white" alt="Current status"/></a>
 
   <br/>
 
-  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=22&duration=3500&pause=1000&color=14B8A6&center=true&vCenter=true&width=820&lines=Data+analyst+%E2%86%92+AI+%26+ML+builder;Hackathon+projects+with+live+demos;Honest+metrics.+Limitations+documented." alt="Typing tagline"/>
+  <img src="https://visitor-badge.laobi.icu/badge?page_id=whatsgooglyKP.whatsgooglyKP&left_color=blue&right_color=green&left_text=Profile%20Views" alt="Profile views"/>
+  <img src="https://img.shields.io/github/stars/whatsgooglyKP?style=flat&logo=github&labelColor=blue&color=green" alt="Stars"/>
+  <img src="https://img.shields.io/github/followers/whatsgooglyKP?style=flat&logo=github&labelColor=blue&color=green" alt="Followers"/>
+
+  <br/>
+
+  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=22&duration=3500&pause=1000&color=3B82F6&center=true&vCenter=true&width=760&lines=Data+analyst+%E2%86%92+AI+%26+ML+builder+%F0%9F%9A%80;NFL+Big+Data+Bowl+2027+Open+Track+%F0%9F%8F%88;1st+Place+Overall%2C+305+HackShells+%F0%9F%8F%86;Honest+metrics.+Limitations+documented.+%F0%9F%94%AC" alt="Typing tagline"/>
 </div>
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="">
@@ -18,12 +25,96 @@
 
 I'm Kevin Pinard, based in **Eustis, FL**. I spent **2.5 years as a data analyst** and **1.5 years in logistics working on data projects**, and now I build applied AI and ML systems in public. I like problems where a model has to earn trust: I report out-of-fold results, document what a model can't tell you, and label what is simulated.
 
-🎓 **Education:** M.S. in Artificial Intelligence (Udacity / Woolf University, Malta — 3.9 GPA, expected Sep 2027) · B.A. in Economics (Rollins College)<br/>
-📊 **Background:** Data analysis → logistics data projects → applied ML and multi-agent systems<br/>
-🧪 **Style:** Ship a working demo, then document the limits (see each project's model card / limitations section)<br/>
-🏅 **Credentials:** Google Developer Groups (GDG), Kaggle, and Devpost badges<br/>
-🌱 **Currently building:** My main project is the [NFL Big Data Bowl 2027](https://github.com/whatsgooglyKP/NFL-Big-Data-Bowl-2027-Combine-Testing.v1) Open Track entry, plus the Risk-Managed ETF Agent (in progress)<br/>
-📫 **Reach me:** [KP@kevinpinard.studio](mailto:KP@kevinpinard.studio) · [LinkedIn](https://www.linkedin.com/in/pinardkevin) · [kevinpinard.studio](https://kevinpinard.studio/home)
+🎓 M.S. Artificial Intelligence at Udacity / Woolf University (Malta) · 3.9 GPA · Expected Sep 2027<br/>
+📊 B.A. Economics, Rollins College<br/>
+🏈 **Main project:** [NFL Big Data Bowl 2027](https://github.com/whatsgooglyKP/NFL-Big-Data-Bowl-2027-Combine-Testing.v1) Open Track entry<br/>
+🏆 First Place Overall (Session B), 305 HackShells EmpowHER<br/>
+🧪 Ship a working demo, then document the limits (see each project's model card / limitations section)<br/>
+🏅 Google Developer Groups (GDG), Kaggle, and Devpost badges<br/>
+🌱 Currently building the NFL Big Data Bowl entry and the Risk-Managed ETF Agent (in progress)<br/>
+📫 [KP@kevinpinard.studio](mailto:KP@kevinpinard.studio) · [LinkedIn](https://www.linkedin.com/in/pinardkevin) · [kevinpinard.studio](https://kevinpinard.studio/home)
+
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="">
+
+## 🏢 Experience & Education
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+<h3>Data Analyst</h3>
+
+<b>Data analysis role</b><br/>
+<sub>2.5 years</sub>
+
+<p>
+<img src="https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black"/>
+<img src="https://img.shields.io/badge/Analytics-2563EB?style=flat-square"/>
+<img src="https://img.shields.io/badge/Reporting-10B981?style=flat-square"/>
+</p>
+
+<ul>
+<li>Built analytics and reporting software, including Power BI work</li>
+<li>Moved from analysis into applied AI and ML projects</li>
+</ul>
+
+</td>
+<td width="50%" valign="top">
+
+<h3>Logistics Data Projects</h3>
+
+<b>Logistics</b><br/>
+<sub>1.5 years</sub>
+
+<p>
+<img src="https://img.shields.io/badge/Logistics-2563EB?style=flat-square"/>
+<img src="https://img.shields.io/badge/Data%20Projects-10B981?style=flat-square"/>
+</p>
+
+<ul>
+<li>Worked on data projects inside a logistics operation</li>
+</ul>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<h3>M.S. Artificial Intelligence</h3>
+
+<b>Udacity / Woolf University, Malta</b><br/>
+<sub>Expected Sep 2027 · 3.9 GPA</sub>
+
+<p>
+<img src="https://img.shields.io/badge/AI%20%2F%20ML-1F6FEB?style=flat-square"/>
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
+<img src="https://img.shields.io/badge/Machine%20Learning-F7931E?style=flat-square"/>
+</p>
+
+<ul>
+<li>Graduate study in artificial intelligence and machine learning</li>
+</ul>
+
+</td>
+<td width="50%" valign="top">
+
+<h3>B.A. Economics</h3>
+
+<b>Rollins College</b><br/>
+<sub>Bachelor of Arts</sub>
+
+<p>
+<img src="https://img.shields.io/badge/Economics-2563EB?style=flat-square"/>
+<img src="https://img.shields.io/badge/Statistics-10B981?style=flat-square"/>
+</p>
+
+<ul>
+<li>Undergraduate degree in economics</li>
+</ul>
+
+</td>
+</tr>
+</table>
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="">
 
@@ -38,11 +129,11 @@ I'm Kevin Pinard, based in **Eustis, FL**. I spent **2.5 years as a data analyst
 </a>
 
 <p>
-<img src="https://img.shields.io/badge/Main%20project-14B8A6?style=flat-square"/>
+<img src="https://img.shields.io/badge/Main%20project-10B981?style=flat-square"/>
 <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
 <img src="https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white"/>
 <img src="https://img.shields.io/badge/Kaggle-20BEFF?style=flat-square&logo=kaggle&logoColor=white"/>
-<img src="https://img.shields.io/badge/Statistics-10B981?style=flat-square"/>
+<img src="https://img.shields.io/badge/Statistics-2563EB?style=flat-square"/>
 </p>
 
 <p align="center"><b>Main project.</b> NFL Big Data Bowl 2027 Open Track: does Combine speed translate to Sunday speed?<br/>Receivers (n=62): Spearman <b>ρ = +0.63</b>. Corners and safeties: no clear link. <b>Open Track due Jan 6, 2027.</b><br/><a href="https://www.kaggle.com/code/kevinpolymath/read-the-combine-through-body-size">Kaggle notebook</a></p>
@@ -127,18 +218,31 @@ I'm Kevin Pinard, based in **Eustis, FL**. I spent **2.5 years as a data analyst
 <p>
 <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
 <img src="https://img.shields.io/badge/ARIMA%20%2F%20ETS-1F6FEB?style=flat-square"/>
-<img src="https://img.shields.io/badge/Alpaca-FFDC00?style=flat-square&logoColor=black"/>
+<img src="https://img.shields.io/badge/Alpaca-FFDC00?style=flat-square"/>
 <img src="https://img.shields.io/badge/Status-In%20Progress-F59E0B?style=flat-square"/>
 </p>
 
 <p align="center"><b>Project in progress.</b> ETS/ARIMA/gradient-boosting ensemble with a hard risk engine and walk-forward backtests on 5 ETFs.<br/>2008 to Oct 2026 out-of-sample: Sharpe <b>0.71</b> vs 0.64 for SPY, max drawdown <b>−13.6%</b> vs −51.9% (CAGR 6.3% vs 11.3%).<br/>A 50-asset version did worse, so the 5-ETF version stays the default. Not financial advice.</p>
 
 </td>
-<td width="50%"></td>
+<td width="50%" align="center" valign="top">
+
+<a href="https://github.com/whatsgooglyKP/gemma-pii-shield">
+  <img src="https://github-stats-extended.vercel.app/api/pin/?username=whatsgooglyKP&repo=gemma-pii-shield&show_owner=true&card_width=400&description_lines_count=2&theme=tokyonight&hide_border=true&border_radius=10" alt="Gemma PII Shield"/>
+</a>
+
+<p>
+<img src="https://img.shields.io/badge/Gemma%204%20QLoRA-4285F4?style=flat-square&logo=google&logoColor=white"/>
+<img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black"/>
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
+<img src="https://img.shields.io/badge/Kaggle-20BEFF?style=flat-square&logo=kaggle&logoColor=white"/>
+</p>
+
+<p align="center">QLoRA fine-tuning of Gemma 4 E2B for English/Spanish finance PII redaction.<br/>Strict span F1 <b>0.542 → 0.764</b> on 500 synthetic test docs; 16.9% of gold spans still leak, so not production-ready.<br/><a href="https://www.kaggle.com/code/kevinpolymath/gemma-pii-shield-baseline-vs-two-fine-tune-rounds">Kaggle notebook</a></p>
+
+</td>
 </tr>
 </table>
-
-**Also worth a look:** [Gemma PII Shield](https://github.com/whatsgooglyKP/gemma-pii-shield) — QLoRA fine-tuning of Gemma 4 E2B for English/Spanish finance PII redaction (strict span F1 **0.542 → 0.764** on 500 synthetic test docs; 16.9% of gold spans still leak, not production-ready; [Kaggle notebook](https://www.kaggle.com/code/kevinpolymath/gemma-pii-shield-baseline-vs-two-fine-tune-rounds)).
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="">
 
@@ -166,35 +270,25 @@ I'm Kevin Pinard, based in **Eustis, FL**. I spent **2.5 years as a data analyst
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="">
 
-## 🏅 Badges & Profiles
-
-<div align="center">
-
-<a href="https://www.kaggle.com/kevinpolymath"><img src="https://img.shields.io/badge/Kaggle-Badges-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" alt="Kaggle"/></a>
-
-</div>
-
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="">
-
 ## 🛠️ Tech Stack
 
 <div align="center">
 
 **Languages**
 
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="40" alt="Python"/>&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" width="40" alt="TypeScript"/>&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="40" alt="JavaScript"/>&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/kotlin/kotlin-original.svg" width="40" alt="Kotlin"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="40" alt="python"/>&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" width="40" alt="typescript"/>&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="40" alt="javascript"/>&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/kotlin/kotlin-original.svg" width="40" alt="kotlin"/>&nbsp;
 
 **Data Science & ML**
 
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" width="40" alt="pandas"/>&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg" width="40" alt="NumPy"/>&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg" width="40" alt="numpy"/>&nbsp;
 <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white"/>&nbsp;
 <img src="https://img.shields.io/badge/LightGBM-2980B9?style=flat-square"/>&nbsp;
 <img src="https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white"/>&nbsp;
-<img src="https://img.shields.io/badge/Kaggle-20BEFF?style=flat-square&logo=kaggle&logoColor=white"/>
+<img src="https://img.shields.io/badge/Kaggle-20BEFF?style=flat-square&logo=kaggle&logoColor=white"/>&nbsp;
 
 **AI & Agents**
 
@@ -202,17 +296,17 @@ I'm Kevin Pinard, based in **Eustis, FL**. I spent **2.5 years as a data analyst
 <img src="https://img.shields.io/badge/Gemini%20Nano-8E75B2?style=flat-square&logo=googlegemini&logoColor=white"/>&nbsp;
 <img src="https://img.shields.io/badge/Firebase%20AI%20Logic-FFCA28?style=flat-square&logo=firebase&logoColor=black"/>&nbsp;
 <img src="https://img.shields.io/badge/Gemma%204%20QLoRA-4285F4?style=flat-square&logo=google&logoColor=white"/>&nbsp;
-<img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black"/>
+<img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black"/>&nbsp;
 
 **Apps, APIs & Deployment**
 
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" width="40" alt="React"/>&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" width="40" alt="Node.js"/>&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/fastapi/fastapi-original.svg" width="40" alt="FastAPI"/>&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/firebase/firebase-original.svg" width="40" alt="Firebase"/>&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" width="40" alt="GitHub"/>&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" width="40" alt="react"/>&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" width="40" alt="nodejs"/>&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/fastapi/fastapi-original.svg" width="40" alt="fastapi"/>&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/firebase/firebase-original.svg" width="40" alt="firebase"/>&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" width="40" alt="github"/>&nbsp;
 <img src="https://img.shields.io/badge/PayPal%20API-003087?style=flat-square&logo=paypal&logoColor=white"/>&nbsp;
-<img src="https://img.shields.io/badge/Render-46E3B7?style=flat-square&logo=render&logoColor=black"/>
+<img src="https://img.shields.io/badge/Render-46E3B7?style=flat-square&logo=render&logoColor=black"/>&nbsp;
 
 </div>
 
@@ -229,9 +323,21 @@ I'm Kevin Pinard, based in **Eustis, FL**. I spent **2.5 years as a data analyst
   <img height="180" align="center" src="https://github-stats-extended.vercel.app/api/top-langs/?username=whatsgooglyKP&layout=compact&langs_count=8&card_width=320&theme=tokyonight&hide_border=true&border_radius=10" alt="Most used languages"/>
 </a>
 
-<!-- Streak card omitted on purpose: commit history is bursty (hackathon sprints), so a streak card would undersell you.
-     Contribution snake is optional and needs a GitHub Action in whatsgooglyKP/whatsgooglyKP writing to an `output` branch. -->
+<br/><br/>
+
+<img height="180" src="https://streak-stats.demolab.com/?user=whatsgooglyKP&theme=tokyonight&hide_border=true&border_radius=10" alt="GitHub contribution streak"/>
+
+<h2>
+  <img src="https://media.giphy.com/media/0fz5uNPHnoVHLEhAW2/giphy.gif" width="30" alt="">
+  Contribution Snake
+</h2>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/whatsgooglyKP/whatsgooglyKP/output/github-contribution-grid-snake-dark.svg"/>
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/whatsgooglyKP/whatsgooglyKP/output/github-contribution-grid-snake.svg"/>
+  <img src="https://raw.githubusercontent.com/whatsgooglyKP/whatsgooglyKP/output/github-contribution-grid-snake.svg" alt="GitHub contribution snake"/>
+</picture>
 
 </div>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,100:14B8A6&height=120&section=footer" alt=""/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:3B82F6,100:10B981&height=120&section=footer" alt=""/>
