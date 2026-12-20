@@ -3,10 +3,10 @@
 <div align="center">
   <a href="mailto:KP@kevinpinard.studio"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
   <a href="https://www.linkedin.com/in/pinardkevin"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="https://kevinpinard.studio/home"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=About.me&logoColor=white" alt="Portfolio"/></a>
+  <a href="https://www.kevinpinard.studio/ares-loop"><img src="https://img.shields.io/badge/Portfolio-ares--loop-000000?style=for-the-badge&logo=About.me&logoColor=white" alt="Portfolio"/></a>
   <a href="https://www.kaggle.com/kevinpolymath"><img src="https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" alt="Kaggle"/></a>
   <a href="https://www.youtube.com/@whatsgooglyKP"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"/></a>
-  <a href="https://github.com/whatsgooglyKP/NFL-Big-Data-Bowl-2027-Combine-Testing.v1"><img src="https://img.shields.io/badge/Status-Building%20NFL%20Big%20Data%20Bowl-blue?style=for-the-badge&logo=github&logoColor=white" alt="Current status"/></a>
+  <a href="https://github.com/whatsgooglyKP/ares-loop"><img src="https://img.shields.io/badge/Status-Building%20ares--loop-blue?style=for-the-badge&logo=github&logoColor=white" alt="Current status"/></a>
 
   <br/>
 
@@ -16,7 +16,7 @@
 
   <br/>
 
-  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=22&duration=3500&pause=1000&color=3B82F6&center=true&vCenter=true&width=760&lines=Data+analyst+%E2%86%92+AI+%26+ML+builder+%F0%9F%9A%80;NFL+Big+Data+Bowl+2027+Open+Track+%F0%9F%8F%88;1st+Place+Overall%2C+305+HackShells+%F0%9F%8F%86;Honest+metrics.+Limitations+documented.+%F0%9F%94%AC" alt="Typing tagline"/>
+  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=22&duration=3500&pause=1000&color=3B82F6&center=true&vCenter=true&width=760&lines=Data+analyst+%E2%86%92+AI+%26+ML+builder+%F0%9F%9A%80;Featured+project%3A+ares--loop+%F0%9F%94%81;1st+Place+Overall%2C+305+HackShells+%F0%9F%8F%86;Honest+metrics.+Limitations+documented.+%F0%9F%94%AC" alt="Typing tagline"/>
 </div>
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="">
@@ -27,12 +27,13 @@ I'm Kevin Pinard, based in **Eustis, FL**. I spent **2.5 years as a data analyst
 
 🎓 M.S. Artificial Intelligence at Udacity / Woolf University (Malta) · 3.9 GPA · Expected Sep 2027<br/>
 📊 B.A. Economics, Rollins College<br/>
-🏈 **Main project:** [NFL Big Data Bowl 2027](https://github.com/whatsgooglyKP/NFL-Big-Data-Bowl-2027-Combine-Testing.v1) Open Track entry<br/>
+🔁 **Featured project:** [ares-loop](https://github.com/whatsgooglyKP/ares-loop), a closed-loop, two-workflow AI agent · [Live dashboard](https://whatsgooglykp.github.io/ares-loop/) · [Portfolio page](https://www.kevinpinard.studio/ares-loop)<br/>
+🏈 [NFL Big Data Bowl 2027](https://github.com/whatsgooglyKP/NFL-Big-Data-Bowl-2027-Combine-Testing.v1) Open Track entry<br/>
 🏆 First Place Overall (Session B), 305 HackShells EmpowHER<br/>
 🧪 Ship a working demo, then document the limits (see each project's model card / limitations section)<br/>
 🏅 Google Developer Groups (GDG), Kaggle, and Devpost badges<br/>
-🌱 Currently building the NFL Big Data Bowl entry and the Risk-Managed ETF Agent (in progress)<br/>
-📫 [KP@kevinpinard.studio](mailto:KP@kevinpinard.studio) · [LinkedIn](https://www.linkedin.com/in/pinardkevin) · [kevinpinard.studio](https://kevinpinard.studio/home)
+🌱 Currently building ares-loop, the NFL Big Data Bowl entry, and the Risk-Managed ETF Agent (in progress)<br/>
+📫 [KP@kevinpinard.studio](mailto:KP@kevinpinard.studio) · [LinkedIn](https://www.linkedin.com/in/pinardkevin) · [kevinpinard.studio/ares-loop](https://www.kevinpinard.studio/ares-loop)
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="">
 
@@ -124,19 +125,38 @@ I'm Kevin Pinard, based in **Eustis, FL**. I spent **2.5 years as a data analyst
 <tr>
 <td colspan="2" align="center" valign="top">
 
+<a href="https://github.com/whatsgooglyKP/ares-loop">
+  <img src="https://github-stats-extended.vercel.app/api/pin/?username=whatsgooglyKP&repo=ares-loop&show_owner=true&card_width=400&description_lines_count=2&theme=tokyonight&hide_border=true&border_radius=10" alt="ares-loop"/>
+</a>
+
+<p>
+<img src="https://img.shields.io/badge/Featured%20project-10B981?style=flat-square"/>
+<img src="https://img.shields.io/badge/Python%203.11%2B%20stdlib%20only-3776AB?style=flat-square&logo=python&logoColor=white"/>
+<img src="https://img.shields.io/badge/AI%20Agents-8E75B2?style=flat-square"/>
+<img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white"/>
+<img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white"/>
+</p>
+
+<p align="center"><b>Featured project.</b> ares-loop is a closed-loop, two-workflow AI agent and interactive portfolio dashboard, written in Python with zero third-party runtime dependencies.<br/>Workflow 1 (Hackathon Shipper) verifies repo claims with a deterministic Claim-Verifier Gate: <b>100.0% accuracy</b> across 139 test cases (17 real + 122 fabricated/invalid).<br/>Workflow 2 (Career Engine + Gap Detector) matches verified projects to real job postings: <b>94.4% recall@3</b>, <b>83.3% top-1 relevance</b>, and <b>69.5% precision@3</b> vs. a static baseline across 12 postings (~3.6 ms median rank latency). It feeds top skill gaps back into what to build next, and stops for human approval before any submission or publish.<br/><a href="https://whatsgooglykp.github.io/ares-loop/">Live dashboard</a> · <a href="https://www.kevinpinard.studio/ares-loop">Portfolio page</a> · <a href="https://github.com/whatsgooglyKP/ares-loop">GitHub repo</a></p>
+
+</td>
+</tr>
+<tr>
+<td colspan="2" align="center" valign="top">
+
 <a href="https://github.com/whatsgooglyKP/NFL-Big-Data-Bowl-2027-Combine-Testing.v1">
   <img src="https://github-stats-extended.vercel.app/api/pin/?username=whatsgooglyKP&repo=NFL-Big-Data-Bowl-2027-Combine-Testing.v1&show_owner=true&card_width=400&description_lines_count=2&theme=tokyonight&hide_border=true&border_radius=10" alt="NFL Big Data Bowl 2027"/>
 </a>
 
 <p>
-<img src="https://img.shields.io/badge/Main%20project-10B981?style=flat-square"/>
+<img src="https://img.shields.io/badge/NFL%20Big%20Data%20Bowl-10B981?style=flat-square"/>
 <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
 <img src="https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white"/>
 <img src="https://img.shields.io/badge/Kaggle-20BEFF?style=flat-square&logo=kaggle&logoColor=white"/>
 <img src="https://img.shields.io/badge/Statistics-2563EB?style=flat-square"/>
 </p>
 
-<p align="center"><b>Main project.</b> NFL Big Data Bowl 2027 Open Track: does Combine speed translate to Sunday speed?<br/>Receivers (n=62): Spearman <b>ρ = +0.63</b>. Corners and safeties: no clear link. <b>Open Track due Jan 6, 2027.</b><br/><a href="https://www.kaggle.com/code/kevinpolymath/read-the-combine-through-body-size">Kaggle notebook</a></p>
+<p align="center">NFL Big Data Bowl 2027 Open Track: does Combine speed translate to Sunday speed?<br/>Receivers (n=62): Spearman <b>ρ = +0.63</b>. Corners and safeties: no clear link. <b>Open Track due Jan 6, 2027.</b><br/><a href="https://www.kaggle.com/code/kevinpolymath/read-the-combine-through-body-size">Kaggle notebook</a></p>
 
 </td>
 </tr>
@@ -256,7 +276,7 @@ I'm Kevin Pinard, based in **Eustis, FL**. I spent **2.5 years as a data analyst
 | Nov 2026 | PayPal AI Hackathon 2026 | [Keyring for PayPal](https://github.com/whatsgooglyKP/keyring-paypal) · [Devpost](https://devpost.com/software/paypal-ai-hackathon-submission) | Submitted |
 | Nov 2026 | #BuildHybridAI 2026 | [RoadGuard Hybrid](https://github.com/whatsgooglyKP/roadguard-hybrid) · [Devpost](https://devpost.com/software/roadguard-hybrid) | Submitted |
 | Dec 1, 2026 | STEMergent Hacks | [BEACON+ NYC](https://github.com/whatsgooglyKP/beacon-new-york-city-plus) | Submitted, awaiting results |
-| Through Jan 6, 2027 | NFL Big Data Bowl 2027 (Open Track) | [Combine Testing v1](https://github.com/whatsgooglyKP/NFL-Big-Data-Bowl-2027-Combine-Testing.v1) — main project | In progress |
+| Through Jan 6, 2027 | NFL Big Data Bowl 2027 (Open Track) | [Combine Testing v1](https://github.com/whatsgooglyKP/NFL-Big-Data-Bowl-2027-Combine-Testing.v1) | In progress |
 
 <sub>Placements are noted only where earned; other past events are listed as judged or submitted.</sub>
 
@@ -264,7 +284,8 @@ I'm Kevin Pinard, based in **Eustis, FL**. I spent **2.5 years as a data analyst
 
 ## 🌱 Currently Building
 
-- 🏈 **[NFL Big Data Bowl 2027](https://github.com/whatsgooglyKP/NFL-Big-Data-Bowl-2027-Combine-Testing.v1)** — **Main project.** Open Track entry due Jan 6, 2027.
+- 🔁 **[ares-loop](https://github.com/whatsgooglyKP/ares-loop)** — **Featured project.** Closed-loop career and hackathon agent with a [live dashboard](https://whatsgooglykp.github.io/ares-loop/).
+- 🏈 **[NFL Big Data Bowl 2027](https://github.com/whatsgooglyKP/NFL-Big-Data-Bowl-2027-Combine-Testing.v1)** — Open Track entry due Jan 6, 2027.
 - 📈 **[Risk-Managed ETF Agent](https://github.com/whatsgooglyKP/risk-managed-etf-agent)** — project in progress: forecasts, confidence-gated trades, and a hard risk engine (5-ETF version default).
 - 🚀 StarPulse QNX — coming soon
 
