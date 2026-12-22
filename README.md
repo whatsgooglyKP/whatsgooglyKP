@@ -142,6 +142,40 @@ I'm Kevin Pinard, based in **Eustis, FL**. I spent **2.5 years as a data analyst
 </td>
 </tr>
 <tr>
+<td width="50%" align="center" valign="top">
+
+<a href="https://github.com/whatsgooglyKP/starpulse-qnx">
+  <img src="https://github-stats-extended.vercel.app/api/pin/?username=whatsgooglyKP&repo=starpulse-qnx&show_owner=true&card_width=400&description_lines_count=2&theme=tokyonight&hide_border=true&border_radius=10" alt="StarPulse QNX"/>
+</a>
+
+<p>
+<img src="https://img.shields.io/badge/QNX%20SDP%208.0-111827?style=flat-square"/>
+<img src="https://img.shields.io/badge/C%2B%2B17-00599C?style=flat-square&logo=cplusplus&logoColor=white"/>
+<img src="https://img.shields.io/badge/Kotlin%20%2F%20Android-7F52FF?style=flat-square&logo=kotlin&logoColor=white"/>
+<img src="https://img.shields.io/badge/Starlink%20Telemetry-2563EB?style=flat-square"/>
+</p>
+
+<p align="center"><b>QNX Global Hackathon 2026 (Automotive &amp; Mobility).</b><br/>Deterministic 250 ms QNX 8.0 vehicle black-box for live Starlink Mini + Pixel 10 telemetry: <b>p50 1.810 µs</b> / <b>p95 3.564 µs</b> native IPC round-trip and <b>122–221 ms</b> median incident delay.<br/><a href="https://youtu.be/ii8VHKLe3Oo">Demo video</a> · <a href="https://github.com/whatsgooglyKP/starpulse-qnx">GitHub repo</a></p>
+
+</td>
+<td width="50%" align="center" valign="top">
+
+<a href="https://github.com/whatsgooglyKP/blast-radius">
+  <img src="https://github-stats-extended.vercel.app/api/pin/?username=whatsgooglyKP&repo=blast-radius&show_owner=true&card_width=400&description_lines_count=2&theme=tokyonight&hide_border=true&border_radius=10" alt="Blast Radius"/>
+</a>
+
+<p>
+<img src="https://img.shields.io/badge/Codegeist%202026-0052CC?style=flat-square&logo=atlassian&logoColor=white"/>
+<img src="https://img.shields.io/badge/Atlassian%20Forge-2684FF?style=flat-square"/>
+<img src="https://img.shields.io/badge/Rovo%20Agent-8E75B2?style=flat-square"/>
+<img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white"/>
+</p>
+
+<p align="center"><b>Atlassian Codegeist 2026 (Apps for Software Teams).</b><br/>Two-app Atlassian Forge system that scores Bitbucket PR risk (<b>0–100</b>), surfaces Jira blockers, past incidents, Confluence docs, and suggested reviewers, and ships a <b>6-action Rovo agent</b> backed by <b>93 automated tests</b>.<br/><a href="https://www.youtube.com/watch?v=ALS4nHTkDzg">Demo video</a> · <a href="https://github.com/whatsgooglyKP/blast-radius">GitHub repo</a></p>
+
+</td>
+</tr>
+<tr>
 <td colspan="2" align="center" valign="top">
 
 <a href="https://github.com/whatsgooglyKP/NFL-Big-Data-Bowl-2027-Combine-Testing.v1">
